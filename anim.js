@@ -71,11 +71,11 @@ document.addEventListener('DOMContentLoaded', function() {
     if (btnCopiar) {
         btnCopiar.addEventListener('click', function() {
             const datos = `
-Nombre: Anatolli Devorak Qwerty
-Empresa: Duckling Productions / Ganzo Island
-Teléfono: +52 951 123 2222
-Correo: contacto@duckling.com
-Web: https://duckling.com
+Nombre: Santiago Leyva Carreón
+Empresa: Onix
+Teléfono: +52 951 472 5569
+Correo: santiago35lc@institutosanpablo.edu.mx
+Web: https://v.gd/tspBSj
             `.trim();
 
             // Usar clipboard API con fallback
